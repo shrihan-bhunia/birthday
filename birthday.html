@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffe6ef">
+  <title>Happy Birthday, My Sunflower 🌻</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body class="birthday-page" data-page="birthday">
+  <div class="heart-field" aria-hidden="true"></div>
+  <main class="birthday-card">
+    <div class="eyebrow">today is all about you</div>
+    <div class="sunflower">🌻</div>
+    <h1>Happy Birthday,<br><span>My Sunflower</span></h1>
+    <p class="birthday-copy">May your day be as beautiful, warm and wonderful as your smile.</p>
+    <section class="cake-surprise" aria-label="Interactive birthday cake">
+      <p class="cake-eyebrow">Make a birthday wish ✨</p>
+      <h2 class="cake-heading">A little cake, just for you</h2>
+      <p class="cake-instruction" id="cake-instruction">Tap the little knife to cut your birthday cake!</p>
+
+      <div class="cake-stage" id="cake-stage">
+        <div class="cake-sparkle sparkle-one">✦</div>
+        <div class="cake-sparkle sparkle-two">✧</div>
+        <div class="cake-sparkle sparkle-three">♡</div>
+        <div class="cake-plate"></div>
+        <div class="cake">
+          <div class="cake-top">
+            <div class="candle candle-one"><span class="flame"></span></div>
+            <div class="candle candle-two"><span class="flame"></span></div>
+            <div class="candle candle-three"><span class="flame"></span></div>
+            <span class="cake-berry berry-one">♥</span>
+            <span class="cake-berry berry-two">♥</span>
+            <span class="cake-berry berry-three">♥</span>
+          </div>
+          <div class="cake-body">
+            <div class="cake-half cake-left">
+              <span class="frosting-drip drip-one"></span>
+              <span class="frosting-drip drip-two"></span>
+              <span class="frosting-drip drip-three"></span>
+            </div>
+            <div class="cake-half cake-right">
+              <span class="frosting-drip drip-one"></span>
+              <span class="frosting-drip drip-two"></span>
+              <span class="frosting-drip drip-three"></span>
+            </div>
+          </div>
+        </div>
+        <div class="cake-knife" aria-hidden="true">🔪</div>
+      </div>
+
+      <button id="cut-cake" class="button cake-cut-button" type="button">
+        <span aria-hidden="true">🔪</span> Cut the cake
+      </button>
+      <p class="cake-after-message hidden" id="cake-after-message">May all your wishes come true, my Sunflower! 💗</p>
+      <p class="cake-music-note" id="cake-music-note">♪ A birthday melody is waiting for you</p>
+    </section>
+
+    <section class="ribbon-area" aria-label="Birthday gift">
+      <div class="gift-box" id="gift-box">
+        <div class="gift-lid"></div>
+        <div class="gift-ribbon ribbon-vertical"></div>
+        <div class="gift-ribbon ribbon-horizontal"></div>
+        <div class="bow">🎀</div>
+      </div>
+      <p id="ribbon-caption">A little surprise is waiting…</p>
+      <button id="cut-ribbon" class="button">Open your surprise ✂</button>
+      <a id="letter-link" class="button button-secondary hidden" href="letter.html">My Words to You 💌</a>
+    </section>
+    <p class="tiny-note">A day filled with love, just like you deserve.</p>
+  </main>
+</body>
+</html>
