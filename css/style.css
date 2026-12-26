@@ -270,3 +270,19 @@ input:focus { border-color: var(--deep-pink); box-shadow: 0 0 0 3px #f9dce6; }
   .cake-stage { transform: scale(.9); transform-origin: center bottom; margin-bottom: -15px; }
   .cake-knife { right: 0; }
 }
+
+
+/* Detached cake slice pops out after the cut. */
+.cake-slice { position:absolute; z-index:6; left:calc(50% + 24px); bottom:49px; width:82px; height:92px; opacity:0; pointer-events:none; transform:translate(0,0) scale(.72); transform-origin:50% 85%; }
+.cake-slice .slice-top { position:absolute; inset:0 0 25px; background:linear-gradient(145deg,#fffaf2,#f5b8c9 75%); clip-path:polygon(0 18%,100% 0,100% 100%,0 78%); border-radius:12px 12px 5px 5px; filter:drop-shadow(0 3px 2px #a94f7030); }
+.cake-slice .slice-cream { position:absolute; left:1px; right:1px; top:48px; height:13px; background:#fff0e7; transform:skewY(-10deg); box-shadow:0 15px 0 #e99ab2,0 27px 0 #fff0e7,0 39px 0 #d87999; }
+.cake-slice .slice-bottom { position:absolute; left:0; right:0; bottom:0; height:25px; background:linear-gradient(180deg,#e99ab2,#d87999); clip-path:polygon(0 0,100% 22%,100% 100%,0 78%); border-radius:0 0 7px 10px; }
+.cake-slice .slice-berry { position:absolute; top:16px; left:35px; z-index:2; color:#d94f7b; font-size:15px; }
+.cake-stage.cut .cake-slice { animation:slice-pop-out 1.05s .55s cubic-bezier(.18,.85,.25,1.2) forwards; }
+@keyframes slice-pop-out {
+  0% { opacity:0; transform:translate(0,0) scale(.72) rotate(0); }
+  45% { opacity:1; transform:translate(35px,-22px) scale(1.08) rotate(8deg); }
+  75% { opacity:1; transform:translate(70px,-48px) scale(1.02) rotate(13deg); }
+  100% { opacity:1; transform:translate(76px,-35px) scale(1) rotate(10deg); }
+}
+@media(max-width:480px) { .cake-slice { left:calc(50% + 15px); transform-origin:40% 85%; } }

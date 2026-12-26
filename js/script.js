@@ -83,7 +83,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (cakeButton.disabled) return;
         cakeButton.disabled = true;
         cakeStage.classList.add("cut");
-        cakeInstruction.textContent = "One little cut… and a whole lot of love! 💗";
+        cakeInstruction.textContent = "The knife makes a little cut, and your slice is served! 💗";
         cakeMusicNote.textContent = "♪ Happy Birthday to You ♫";
         playHappyBirthdayTune();
         launchCakeConfetti();

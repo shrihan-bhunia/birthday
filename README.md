@@ -45,3 +45,9 @@ The YouTube embed is visually hidden so the letter page has no visible video. Pl
 
 ## Interactive birthday cake
 The second page (`birthday.html`) now includes a cake-cutting surprise. Tap **Cut the cake** to animate the cake, launch colourful confetti/ribbons, and play a synthesized Happy Birthday melody. The melody is generated in the browser with Web Audio, so no separate audio file is required. Browsers require a visitor interaction before sound can play.
+
+
+## Birthday cake animation update
+The birthday page now animates a separate cake slice popping out after the cut. The existing synthesized Happy Birthday melody still plays when the cake is cut.
+
+A custom MP3 was not included in the upload. To use a particular song, add an audio file you have permission to use and connect it to an HTML audio element.
